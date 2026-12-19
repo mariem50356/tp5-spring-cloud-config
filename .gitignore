@@ -1,0 +1,27 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse / VS Code
+.classpath
+.project
+.settings/
+.vscode/
+
+# Secrets et configuration locale : ne jamais versionner
+.env
+*.env
+application-local.properties
+application-local.yml
+
+# Systeme
+.DS_Store
+Thumbs.db
+*.log
+calculatrice-config-repo/
